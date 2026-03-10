@@ -1,0 +1,15 @@
+services:
+  db:
+    image: postgres:18
+    container_name: db_chatbotllm
+    environment:
+      POSTGRES_USER: minhthuww
+      POSTGRES_PASSWORD: 111111
+      POSTGRES_DB: db_chatbotllm
+    ports:
+      - "5442:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql
+
+volumes:
+  pgdata:

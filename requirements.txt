@@ -1,0 +1,25 @@
+
+# ===== Web framework =====
+fastapi
+uvicorn[standard]
+pydantic
+
+# ===== Database =====
+SQLAlchemy
+asyncpg
+
+# ===== Security / Auth =====
+pwdlib[argon2   ]
+PyJWT
+python-dotenv
+email-validator
+
+# ===== AI / RAG =====
+groq
+pinecone
+sentence-transformers
+greenlet
+
+# ===== Document processing =====
+PyPDF2
+python-docx
